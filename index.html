@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Personal Finance Dashboard</title>
 
-<!-- Google Fonts -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 
 <style>
@@ -20,10 +19,6 @@
     --muted: #6b7280;
 }
 
-* {
-    box-sizing: border-box;
-}
-
 body {
     margin: 0;
     font-family: 'Inter', sans-serif;
@@ -36,7 +31,6 @@ body {
     min-height: 100vh;
 }
 
-/* Sidebar */
 .sidebar {
     width: 260px;
     background-color: #111827;
@@ -57,20 +51,17 @@ body {
     color: #e5e7eb;
     text-decoration: none;
     border-radius: 8px;
-    transition: background 0.2s;
 }
 
 .sidebar a:hover {
     background-color: #1f2933;
 }
 
-/* Main */
 .main {
     flex: 1;
     padding: 30px;
 }
 
-/* Header */
 .header {
     display: flex;
     justify-content: space-between;
@@ -81,7 +72,6 @@ body {
 .header h1 {
     font-family: 'Poppins', sans-serif;
     font-weight: 600;
-    margin: 0;
 }
 
 .balance {
@@ -92,7 +82,6 @@ body {
     font-weight: 600;
 }
 
-/* Cards */
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -126,7 +115,6 @@ body {
     font-size: 1rem;
 }
 
-/* Table */
 .transactions {
     background-color: var(--card);
     padding: 25px;
@@ -186,23 +174,23 @@ td {
 
         <div class="header">
             <h1>Personal Finance</h1>
-            <div class="balance">$12,450.00</div>
+            <div class="balance">₹ 12,450.00</div>
         </div>
 
         <section class="cards">
             <div class="card income">
                 <h3>Income</h3>
-                <input type="number" placeholder="Enter income">
+                <input type="number" placeholder="Enter income (₹)">
             </div>
 
             <div class="card expense">
                 <h3>Expenses</h3>
-                <input type="number" placeholder="Enter expenses">
+                <input type="number" placeholder="Enter expenses (₹)">
             </div>
 
             <div class="card saving">
                 <h3>Savings</h3>
-                <p>$5,200.00</p>
+                <p>₹ 5,200.00</p>
             </div>
         </section>
 
@@ -217,12 +205,12 @@ td {
                 <tr>
                     <td>2026-01-01</td>
                     <td>Salary</td>
-                    <td class="amount positive">+$3,000</td>
+                    <td class="amount positive">+ ₹ 3,000</td>
                 </tr>
                 <tr>
                     <td>2026-01-02</td>
                     <td>Groceries</td>
-                    <td class="amount negative">-$120</td>
+                    <td class="amount negative">- ₹ 120</td>
                 </tr>
             </table>
         </section>
